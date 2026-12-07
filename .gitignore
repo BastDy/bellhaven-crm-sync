@@ -1,0 +1,19 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local data
+*.db
+*.sqlite*
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Logs and tooling
+logs/
+*.log
+.claude/
